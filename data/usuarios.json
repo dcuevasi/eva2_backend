@@ -1,0 +1,28 @@
+[
+    {
+        "nombre": "María",
+        "apellido": "González",
+        "email": "maria.gonzalez@clientefeliz.com",
+        "contraseña": "$2y$12$dYdOFTVVjTIu7s2\/CNxqHuxHhxunK4W.R26vRuvUlp2vBw\/0QhYCa",
+        "fecha_nacimiento": "1985-03-15",
+        "telefono": "+56912345678",
+        "direccion": "Av. Providencia 123, Santiago",
+        "rol": "Reclutador",
+        "id": "68a5411c2bc5f",
+        "fecha_registro": "2025-08-20 03:29:32",
+        "estado": "Activo"
+    },
+    {
+        "nombre": "Juan",
+        "apellido": "Pérez",
+        "email": "juan.perez@gmail.com",
+        "contraseña": "$2y$12$Jus03Mu0XDut\/fmvQ721luyMrd76y1z6gDOukP85.qpBl.z5f\/6um",
+        "fecha_nacimiento": "1992-07-20",
+        "telefono": "+56987654321",
+        "direccion": "Calle Falsa 456, Santiago",
+        "rol": "Candidato",
+        "id": "68a5430ab1f15",
+        "fecha_registro": "2025-08-20 03:37:46",
+        "estado": "Activo"
+    }
+]

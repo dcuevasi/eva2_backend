@@ -1,0 +1,11 @@
+[
+    {
+        "candidato_id": "test123",
+        "oferta_laboral_id": "test456",
+        "usuario_rol": "Candidato",
+        "id": "68a54574ceca9",
+        "estado_postulacion": "Postulando",
+        "fecha_postulacion": "2025-08-20 03:48:04",
+        "fecha_actualizacion": "2025-08-20 03:48:04"
+    }
+]
